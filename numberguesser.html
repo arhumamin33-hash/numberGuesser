@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guesser</title>
+</head>
+<body>
+    <h1 id="text" class="text"></h1>
+    <input placeholder="I will guess your number." class="input" type="number" id="input" >
+    <button class="button" id="button" onclick="guess()">Guess!</button>
+
+    <style>
+        .text{
+            text-align: center;
+            justify-content: center;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-shadow: 2px 2px 2px rgb(0, 0, 0);
+            color: white;
+        }
+
+        .input{
+            margin: auto;
+            display: flex;
+            position: relative;
+            justify-content: center;
+        }
+
+        .button{
+             margin: auto;
+             margin-top: 10px;
+            display: flex;
+            position: relative;
+            justify-content: center;
+        }
+
+        body{
+         background-color:blanchedalmond;
+        }
+    </style>
+
+
+    <script>
+        let input = document.getElementById("input")
+        let button = document.getElementById("button")
+        let text = document.getElementById("text")
+
+
+        function guess(){
+           if (input.value != ''){
+            text.textContent = "I guess your number is " + input.value + "!";
+           }
+          
+        }
+
+      
+    </script>
+</body>
+
+
+</html>
